@@ -1,0 +1,18 @@
+project_id = "aarohan-academy-lms"
+
+[api]
+port = 57321
+
+[db]
+port = 57322
+shadow_port = 57320
+major_version = 17
+
+[studio]
+port = 57323
+
+[local_smtp]
+port = 57324
+
+[analytics]
+enabled = false
